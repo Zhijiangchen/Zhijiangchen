@@ -38,7 +38,13 @@ I am deeply passionate about the field of robotics and control. I have a keen in
 
 ---
 ---
+---
 
+<div align="center">
+
+<img src="./assets/continuously-evolving.gif" width="850" alt="Continuously evolving..." />
+
+</div>
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1500&color=818CF8&center=true&vCenter=true&repeat=true&width=600&height=70&lines=Continuously+evolving..." alt="Continuously evolving" />
