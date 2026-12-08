@@ -1,14 +1,14 @@
-# Hi there, I'm [你的名字] 👋
+# Hi there, I'm Zhijiang CHEN 👋
 
-> 🤖 机器人工程师 | 学生 | 专注于双机械臂协同控制与力控算法
+> 🤖 Robotics Engineer | PHD | Specializing in Guidance, Navigation & Control 
 
-我热衷于构建...（写一句你的个人简介）。目前正在学习 ROS2、运动规划与控制理论。
+I am deeply passionate about the field of robotics and control. I have a keen interest in drones, humanoid robots, quadruped robots, and dual-arm industrial robots, and I am highly enthusiastic about research spanning everything from low-level control to "cerebellar" and "cerebral" (mid-to-high-level) control systems.
 
 ---
 
 ### 🛠️ 技术栈 (Tech Stack)
 
-**💻 编程与开发 (Programming & Development)**
+**💻 Programming & Development**
 
 ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
@@ -17,7 +17,8 @@
 ![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-**🚀 机器人与仿真 (Robotics & Simulation)**
+**🚀 Robotics & Simulation**
+![ROS](https://img.shields.io/badge/ROS?style=for-the-badge&logo=ros&logoColor=white)
 
 ![ROS2](https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white)
 ![MuJoCo](https://img.shields.io/badge/MuJoCo-FF6C37?style=for-the-badge&logo=unity&logoColor=white)
