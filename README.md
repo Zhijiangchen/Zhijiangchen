@@ -6,7 +6,7 @@ I am deeply passionate about the field of robotics and control. I have a keen in
 
 ---
 
-### 🛠️  (Tech Stack)
+### 🛠️ Tech Stack
 
 **💻 Programming & Development**
 
