@@ -6,7 +6,7 @@ I am deeply passionate about the field of robotics and control. I have a keen in
 
 ---
 
-### 🛠️ 技术栈 (Tech Stack)
+### 🛠️  (Tech Stack)
 
 **💻 Programming & Development**
 
@@ -18,6 +18,7 @@ I am deeply passionate about the field of robotics and control. I have a keen in
 ![Linux](https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 **🚀 Robotics & Simulation**
+
 ![ROS](https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white&color=22314E)
 ![ROS2](https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white)
 ![MuJoCo](https://img.shields.io/badge/MuJoCo-FF6C37?style=for-the-badge&logo=unity&logoColor=white)
@@ -25,7 +26,7 @@ I am deeply passionate about the field of robotics and control. I have a keen in
 
 ---
 
-### 🚀 精选项目 (Featured Projects)
+### 🚀  Featured Projects
 
 *   📦 **[你的项目名称 1](项目链接)** - 一句话介绍你的项目，比如：基于 MATLAB 和 MuJoCo 的双臂抓取仿真。
 *   🤖 **[你的项目名称 2](项目链接)** - 一句话介绍，比如：自适应导纳控制算法实现。
