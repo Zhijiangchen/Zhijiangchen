@@ -3,7 +3,10 @@
 > 🤖 Robotics Engineer | PHD | Specializing in Guidance, Navigation & Control 
 
 I am deeply passionate about the field of robotics and control. I have a keen interest in drones, humanoid robots, quadruped robots, and dual-arm industrial robots, and I am highly enthusiastic about research spanning everything from low-level control to "cerebellar" and "cerebral" (mid-to-high-level) control systems.
-<span style="color:red; font-weight:bold;">Only projects available for public access are shown; private projects are excluded.</span>
+![Notice](https://img.shields.io/badge/Only%20public%20projects%20are%20shown%3B%20private%20projects%20are%20excluded.-D32F2F?style=for-the-badge)
+```diff
+- Only projects available for public access are shown; private projects are excluded.
+```
 
 ---
 
@@ -29,9 +32,19 @@ I am deeply passionate about the field of robotics and control. I have a keen in
 
 ### 🚀  Featured Projects
 
-*   📦 **[你的项目名称 1](项目链接)** - 一句话介绍你的项目，比如：基于 MATLAB 和 MuJoCo 的双臂抓取仿真。
-*   🤖 **[你的项目名称 2](项目链接)** - 一句话介绍，比如：自适应导纳控制算法实现。
-*   🧠 **[你的项目名称 3](项目链接)** - 一句话介绍，比如：基于强化学习的机械臂轨迹规划。
+* 🌶️ **[Robotic Chili Pepper Harvesting]([PROJECT_URL](https://github.com/Zhijiangchen/Planning-and-Control-for-Single-Arm-Chili-Pepper-Harvesting))** — Single-arm collision-aware motion planning and model-based trajectory tracking using RRT-Connect, TOPP-RA, Pinocchio, and ROS, validated on an Elfin E03 robotic manipulator.
 
+* 🤖 **[Dual-Arm Cooperative Grasping and Closed-Chain Transport]([PROJECT_URL](https://github.com/Zhijiangchen/Dual-Arm-Closed-Chain-Manipulation-Prototype_elfin03))** — Vision-guided bimanual manipulation integrating FoundationPose-based 6D pose estimation, adaptive admittance control, and closed-chain hybrid force/position control, with MATLAB/Simulink, MuJoCo, and ROS-based hardware deployment.
+
+* 🎯 **[DMS-Based Dual-Arm Fast Grasping and Tossing]([PROJECT_URL](https://github.com/Zhijiangchen/DMS_research_for_fast_grapping_and_throwing))** — Dynamic bimanual manipulation integrating modulated dynamical systems, pre-grasp quadratic programming, SO(3) orientation control, and four independent energy tanks for passive interaction, coordinated transport, and velocity-specified object release.
+
+---
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1500&color=818CF8&center=true&vCenter=true&repeat=true&width=600&height=70&lines=Continuously+evolving..." alt="Continuously evolving" />
+
+</div>
 ---
 *📫 Email：ZhijiangCHEN80@gmail.com*
