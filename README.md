@@ -33,4 +33,4 @@ I am deeply passionate about the field of robotics and control. I have a keen in
 *   🧠 **[你的项目名称 3](项目链接)** - 一句话介绍，比如：基于强化学习的机械臂轨迹规划。
 
 ---
-*📫 如何联系我：[你的邮箱] | [你的领英链接]*
+*📫 Email：ZhijiangCHEN80@gmail.com*
