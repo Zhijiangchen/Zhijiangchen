@@ -3,10 +3,8 @@
 > 🤖 Robotics Engineer | PHD | Specializing in Guidance, Navigation & Control 
 
 I am deeply passionate about the field of robotics and control. I have a keen interest in drones, humanoid robots, quadruped robots, and dual-arm industrial robots, and I am highly enthusiastic about research spanning everything from low-level control to "cerebellar" and "cerebral" (mid-to-high-level) control systems.
+
 ![Notice](https://img.shields.io/badge/Only%20public%20projects%20are%20shown%3B%20private%20projects%20are%20excluded.-D32F2F?style=for-the-badge)
-```diff
-- Only projects available for public access are shown; private projects are excluded.
-```
 
 ---
 
