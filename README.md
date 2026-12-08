@@ -18,7 +18,8 @@ I am deeply passionate about the field of robotics and control. I have a keen in
 ![Linux](https://img.shields.io/badge/LINUX-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 **🚀 Robotics & Simulation**
-![ROS](https://img.shields.io/badge/ROS?style=for-the-badge&logo=ros&logoColor=white)
+![Static Badge](https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white&color=22314E)
+
 
 ![ROS2](https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white)
 ![MuJoCo](https://img.shields.io/badge/MuJoCo-FF6C37?style=for-the-badge&logo=unity&logoColor=white)
